@@ -1,0 +1,59 @@
+{
+  "format": "kepler-adventure/1",
+  "titel": "Nachts im Kepler",
+  "start": "klasse",
+  "states": {
+    "klasse": {
+      "art": ["  _________ ", " |  22:00  |", " |_________|", "    |   |   "],
+      "text": "Du wachst im Klassenzimmer auf. Es ist dunkel und die Schule ist zugesperrt.",
+      "optionen": [
+        { "label": "Auf den Gang gehen", "ziel": "gang" },
+        { "label": "Weiterschlafen", "ziel": "morgen" }
+      ]
+    },
+    "gang": {
+      "text": "Am Gang flackert ein Licht. Links ist der Informatiksaal, unten das Buffet.",
+      "optionen": [
+        { "label": "In den Informatiksaal", "ziel": "edvsaal" },
+        { "label": "Zum Buffet", "ziel": "buffet" },
+        { "label": "Zurück in die Klasse", "ziel": "klasse" }
+      ]
+    },
+    "edvsaal": {
+      "art": [" .-------. ", " | >_    | ", " '-------' ", "  _|___|_  "],
+      "text": "Ein Rechner läuft noch. Am Schirm steht: 'Passwort für das Haustor?'",
+      "optionen": [
+        { "label": "1234 eingeben", "ziel": "alarm" },
+        { "label": "Den Zettel unter der Tastatur lesen", "ziel": "zettel" },
+        { "label": "Zurück auf den Gang", "ziel": "gang" }
+      ]
+    },
+    "buffet": {
+      "text": "Eine letzte Leberkässemmel liegt in der Vitrine.",
+      "optionen": [
+        { "label": "Essen und nachdenken", "ziel": "gang" },
+        { "label": "Durch das Küchenfenster klettern", "ziel": "alarm" }
+      ]
+    },
+    "zettel": {
+      "text": "Auf dem Zettel steht: 'Das Tor kennt nur die Umlaufbahnen.' Darunter: ELLIPSE.",
+      "optionen": [
+        { "label": "ELLIPSE eingeben", "ziel": "frei" },
+        { "label": "KREIS eingeben", "ziel": "alarm" }
+      ]
+    },
+    "frei": {
+      "art": ["    \\o/   ", "     |    ", "    / \\   "],
+      "text": "Das Tor summt und springt auf. Du bist frei!",
+      "ende": "gewonnen"
+    },
+    "alarm": {
+      "text": "Die Alarmanlage heult los. Der Schulwart ist nicht begeistert.",
+      "ende": "verloren"
+    },
+    "morgen": {
+      "text": "Du wachst erst in der ersten Stunde auf. Alle starren dich an.",
+      "ende": "verloren"
+    }
+  }
+}
